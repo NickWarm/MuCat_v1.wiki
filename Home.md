@@ -1,6 +1,6 @@
 # 重點features
 
-做這專案時一路採了各種雷，想要看詳細的開發過程請見wiki資料夾底下的[Dev_Notes](./wiki/Dev_Notes)
+做這專案時一路採了各種雷，想要看詳細的開發過程請見wiki資料夾底下的[Dev_Notes](https://github.com/NickWarm/MuCat_v1/tree/dev/wiki/Dev_Notes)
 
 ## 開放權限給特定人編輯「實驗室公告」
 
@@ -11,7 +11,7 @@
   - 在後台的`post_controllers.rb`撰寫純Ruby來存入user與post的中介表，之後透過中介表去確認這篇文章能夠編輯的人
 
 實作筆記
-- [note_2_0.md](wiki/Dev_Notes/note_2_0.md)
+- [note_2_0.md](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/Dev_Notes/note_2_0.md)
 
 
 抓蟲筆記
@@ -28,9 +28,9 @@
 使用Semantic_UI的[Toggle](http://semantic-ui.com/modules/checkbox.html#toggle)
 
 筆記
-- 實作：[not6_6.md](./wiki/Dev_Notes/note_6.md)
-- 可行的想法：[onlyone_or_everyone.md](./wiki/features/other_can_edit/onlyone_or_everyone.md)
-- 最初的錯誤想法：[wrong_way.md](./wiki/features/other_can_edit/wrong_way.md)
+- 實作：[not6_6.md](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/Dev_Notes/note_6.md)
+- 可行的想法：[onlyone_or_everyone.md](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/features/other_can_edit/onlyone_or_everyone.md)
+- 最初的錯誤想法：[wrong_way.md](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/features/other_can_edit/wrong_way.md)
 
 抓蟲筆記
 - [not6_6 - 抓蟲趣1](https://github.com/NickWarm/MuCat_v1/blob/master/wiki/Dev_Notes/note_6.md#抓蟲趣)
