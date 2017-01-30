@@ -17,7 +17,7 @@
 抓蟲筆記
 - [note_2_1.md - 爭扎時找到的資料](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/Dev_Notes/note_2_1.md#爭扎時找到的資料)
 - [note_2_1.md - 解掉無法存入中介表的bug](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/Dev_Notes/note_2_1.md#解掉無法存入中介表的bug)
-- [note_2_2.md - 抓蟲趣：被授權編輯的人按下update button後噴錯](wiki/Dev_Notes/note_2_2.md)
+- [note_2_2.md - 抓蟲趣：被授權編輯的人按下update button後噴錯](https://github.com/NickWarm/MuCat_v1/blob/dev/wiki/Dev_Notes/note_2_2.md)
 
 最初的構想
 - [controller_design.md](wiki/features/professor_assigned/controller_design.md)
